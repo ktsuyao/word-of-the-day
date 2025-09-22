@@ -1,0 +1,30 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+  margin: 0;
+  padding: 2rem;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #0077cc;
+}
+
+footer {
+  font-size: 10px;
+}
+
+#word-container p {
+  margin: 1rem 0;
+  line-height: 1.5;
+}
